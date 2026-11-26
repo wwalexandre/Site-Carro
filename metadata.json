@@ -1,0 +1,6 @@
+{
+  "name": "Porsche 911 Carrera GTS — Showroom Digital",
+  "description": "Showroom automotivo digital interativo para apresentação do Porsche 911 Carrera GTS (992.2) 2025 T-Hybrid em Vermelho Carmim.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
